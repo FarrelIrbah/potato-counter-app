@@ -1,0 +1,19 @@
+# Virtual Environment (JANGAN DIHAPUS)
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+
+# Output video/gambar (Opsional, agar repo tidak penuh)
+outputs/
+videos/
+*.mp4
+*.avi
+
+# Kunci rahasia (jika ada)
+.env
